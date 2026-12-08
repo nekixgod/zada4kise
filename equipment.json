@@ -1,0 +1,26 @@
+[
+  {
+    "inventory_number": "ТД-001",
+    "name": "Токарный станок К20",
+    "equipment_type":"станок",
+    "department": "Цех Механообработки",
+    "production_year": 2023,
+    "status": "working"
+  },
+  {
+    "inventory_number": "ТД-141",
+    "name": "Фрезерный станок К89",
+    "equipment_type":"станок",
+    "department": "Цех Механообработки",
+    "production_year": 2022,
+    "status": "repair"
+  },
+  {
+     "inventory_number": "ТД-100",
+    "name": "Компрессор",
+    "equipment_type":"оборудование",
+    "department": "Энергетический цех",
+    "production_year": 2023,
+    "status": "working"
+  }
+]

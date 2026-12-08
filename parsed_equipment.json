@@ -1,0 +1,12 @@
+[
+  {
+    "inventory_number": "ТД-001",
+    "name": "Токарный станок К20",
+    "status": "working"
+  },
+  {
+    "inventory_number": "ТД-141",
+    "name": "Фрезерный станок К89",
+    "status": "repair"
+  }
+]
